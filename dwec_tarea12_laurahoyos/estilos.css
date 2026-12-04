@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.item-tarea {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    margin: 8px 0;
+    background-color: #e9ecef;
+    max-width: 500px;
+}
+
+.completada {
+    background-color: lightgreen;
+}
+
+.completada span {
+    text-decoration: line-through;
+}
+
+.item-tarea span {
+    cursor: pointer;
+}
+
+.btn-eliminar {
+    background-color: #b91c1c;
+    color: white;
+}
